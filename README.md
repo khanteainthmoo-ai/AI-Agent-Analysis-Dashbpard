@@ -79,9 +79,3 @@ Key analysis:
 - SLA compliance
 - Performance by ticket complexity
 
-### 3. Customer Experience & Operational Insights
-
-Investigates the factors affecting customer experience and operational performance.
-
-Key analysis:
-- AI escalation# AI-Agent-Analysis-Dashbpard
